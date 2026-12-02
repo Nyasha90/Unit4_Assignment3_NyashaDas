@@ -1,0 +1,6 @@
+record_id,record_type,party,value_or_timestamp,details
+SIM001,CONTACT,Aarav Demo,+91-90000-00001,Synthetic contact record
+SIM002,CONTACT,Mira Sample,+91-90000-00002,Synthetic contact record
+SIM003,SMS,contact_03,2026-11-18 14:32 UTC,Please preserve the device.
+SIM004,CALL_LOG,contact_02,2026-11-17 09:10 UTC,Outgoing — 00:42 (synthetic)
+SIM005,SMS,contact_01,2026-11-16 18:05 UTC,I will share the assignment file.

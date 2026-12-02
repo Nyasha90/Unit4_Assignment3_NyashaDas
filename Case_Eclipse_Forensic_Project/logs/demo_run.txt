@@ -1,0 +1,5 @@
+CASE ECLIPSE — GENERATED DEMO LOG
+Evidence image: evidence/acquired/case_eclipse_demo.img
+Image size: 4687 bytes
+SHA-256: 215a55eaefd34c0057bde42bc93979799be638beb21de8da9fb6eb4a91acc3a2
+Status: synthetic teaching artefact; not a physical-device acquisition.
